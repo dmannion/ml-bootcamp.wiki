@@ -1,6 +1,29 @@
+## Supervised Learning
+
+### Classification
+
+### Regression 
+
+
+
+## Unsupervised Learning
+
+### Clustering
+
+### Density Estimation
+
+
 * https://www.kaggle.com/datasets/fireballbyedimyrnmom/us-counties-covid-19-dataset
 * https://www.kaggle.com/datasets/alexgude/california-traffic-collision-data-from-switrs
 * https://www.kaggle.com/datasets/antaresnyc/human-gut-microbiome-with-asd
 * https://www.kaggle.com/datasets/brunogrisci/brain-cancer-gene-expression-cumida
 * https://www.kaggle.com/datasets/brunogrisci/breast-cancer-gene-expression-cumida
+* https://www.kaggle.com/datasets/crowww/a-large-scale-fish-dataset
+* https://www.kaggle.com/datasets/a2015003713/militaryaircraftdetectiondataset
+* https://www.kaggle.com/datasets/farazrahman/earthquake
+* https://www.kaggle.com/datasets/lincolnzh/martianlunar-crater-detection-dataset/code
+
+
+Tools/Libraries
+* https://github.com/ultralytics/yolov5
 
