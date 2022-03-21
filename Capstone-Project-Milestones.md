@@ -15,7 +15,7 @@
 |    13    | Run Your Code End-to-End with Logging and Testing          | Unit 24     |  5  - 10 Hours  |             |      |           |
 |    14    | Deployment Implementation         | Unit 24                              | 12  - 15 Hours  |             |      |           |
 |    15    | Share your project with the world | Unit 27                              |  2  -  4 Hours  |             |  25  |           |
-|    16    | Final Submission                  | Unit 34                              |                 |             |  26  |           |
+|    16    | Final Submission                  | Unit 34                              |                 | 2022-09-14  |  26  |           |
 
 
 ![image](https://user-images.githubusercontent.com/2767936/159209082-59137c43-f623-4032-be65-94e64a989e39.png)
