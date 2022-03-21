@@ -1,6 +1,6 @@
 | Step no. | What you will do                  | Unit(s) no. & name of deliverable    | Estimated time  | Target Date | Week | Completed |
 | -------- | --------------------------------- |------------------------------------- | --------------- | ----------- | ---- | --------- |
-|     1    | Start Planning for Your Capstone  | Unit 2                               |  0.5 - 1 Hours  |             |      |           |
+|     1    | Start Planning for Your Capstone  | Unit 2                               |  0.5 - 1 Hours  |             |   1  |           |
 |     2    | Collect Your Data                 | Unit 3                               |  2  -   4 Hours |             |      |           |
 |     3    | Benchmark Your Model              | Unit 8                               |  2  -   4 Hours |             |      |           |
 |     4    | Project Proposal                  | Unit 8                               |  2  -   4 Hours |             |      |           |
@@ -14,8 +14,8 @@
 |    12    | Design Your Deployment Solution Architecture               | Unit 23     |  2  -  4 Hours  |             |      |           |
 |    13    | Run Your Code End-to-End with Logging and Testing          | Unit 24     |  5  - 10 Hours  |             |      |           |
 |    14    | Deployment Implementation         | Unit 24                              | 12  - 15 Hours  |             |      |           |
-|    15    | Share your project with the world | Unit 27                              |  2  -  4 Hours  |             |      |           |
-|    16    | Final Submission                  | Unit 34                              |                 |             |      |           |
+|    15    | Share your project with the world | Unit 27                              |  2  -  4 Hours  |             |  25  |           |
+|    16    | Final Submission                  | Unit 34                              |                 |             |  26  |           |
 
 
 ![image](https://user-images.githubusercontent.com/2767936/159209082-59137c43-f623-4032-be65-94e64a989e39.png)
