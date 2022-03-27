@@ -1,5 +1,5 @@
 ### Datasets
-* [fast.ai research datasets collection](https://www.fast.ai/2018/10/16/aws-datasets/)
+* [fast.ai research datasets collection](https://course.fast.ai/datasets)
 * [Google dataset search](https://toolbox.google.com/datasetsearch)
 * [AWS open datasets repository](https://registry.opendata.aws/)
 * [Uber Movement](https://movement.uber.com/)
