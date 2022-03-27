@@ -1,6 +1,6 @@
-UCSD ML Bootcamp Notes
+### Capstone Project
 
-* [Capstone Project Ideas](https://github.com/dmannion/ml-bootcamp/wiki/Capstone-Project-Ideas)
+* [Capstone Rubric](https://github.com/dmannion/ml-bootcamp/wiki/Capstone-Project-Rubric)
 * [Capstone Project Milestones](https://github.com/dmannion/ml-bootcamp/wiki/Capstone-Project-Milestones)
 
 
