@@ -26,6 +26,3 @@
 
 * [Open Knowledge Foundation](https://index.okfn.org/dataset/)
 * [NSF](https://www.nsf.gov/data/)
-
-### More lists
-* https://towardsdatascience.com/top-sources-for-machine-learning-datasets-bb6d0dc3378b
