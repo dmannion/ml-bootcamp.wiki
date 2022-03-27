@@ -9,6 +9,10 @@ Type of Problem
 * [Classification](https://github.com/dmannion/ml-bootcamp/wiki/Classification-Problems)
 * [Regression](https://github.com/dmannion/ml-bootcamp/wiki/Regression-Problems)
 
+***
+* [Dataset Resources](https://github.com/dmannion/ml-bootcamp/wiki/Dataset-Resources)
+***
+
 
 ![MachineLearningAlgorithms](https://user-images.githubusercontent.com/56555785/160157813-2de015e0-c71f-4a24-ba58-4d2bbba1859c.jpg)
 
