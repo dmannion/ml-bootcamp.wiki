@@ -3,7 +3,7 @@
 ***
 
 ### Phase 1
-* Step 1: Initial Project Ideas
+* Step 1: [Initial Project Ideas](https://github.com/dmannion/ml-bootcamp/wiki/Capstone-Project-Ideas)
 * Step 2: [Project Proposal](https://docs.google.com/document/d/1znte063boVwD5DoRFdOR_rLPQOt1CqYCTk92HppgSLg/edit)
 
 
