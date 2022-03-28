@@ -2,6 +2,7 @@
 
 ### Classification
 * [SIIM-ACR Pneumothorax Segmentation](https://www.kaggle.com/competitions/siim-acr-pneumothorax-segmentation)
+  * [Ekhtiar Syed: Exploratory Data Analysis (EDA) and Visualization Techniques.. | PyData Eindhoven 2019](https://youtu.be/YFvtZfHaPR8)
 
 ### Regression 
 
