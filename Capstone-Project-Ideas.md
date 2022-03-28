@@ -1,6 +1,7 @@
 ## Supervised Learning
 
 ### Classification
+* [SIIM-ACR Pneumothorax Segmentation](https://www.kaggle.com/competitions/siim-acr-pneumothorax-segmentation)
 
 ### Regression 
 
