@@ -4,6 +4,10 @@
 * [SIIM-ACR Pneumothorax Segmentation](https://www.kaggle.com/competitions/siim-acr-pneumothorax-segmentation)
   * [Ekhtiar Syed: Exploratory Data Analysis (EDA) and Visualization Techniques.. | PyData Eindhoven 2019](https://youtu.be/YFvtZfHaPR8)
 * [Severstal: Steel Defect Detection](https://www.kaggle.com/competitions/severstal-steel-defect-detection)
+* [Happywhale - Whale and Dolphin Identification](https://www.kaggle.com/c/happy-whale-and-dolphin)
+* [Herbarium 2022 - FGVC9: Identify plant species of the Americas from herbarium specimens](https://www.kaggle.com/competitions/herbarium-2022-fgvc9)
+* [Brain cancer gene expression - CuMiDa](https://www.kaggle.com/datasets/brunogrisci/brain-cancer-gene-expression-cumida)
+  * [SBCB: An Extensively Curated Microarray Database](https://sbcb.inf.ufrgs.br/cumida)
 
 ### Regression 
 
