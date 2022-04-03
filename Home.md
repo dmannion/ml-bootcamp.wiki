@@ -12,6 +12,7 @@ Type of Problem
 ***
 * [Dataset Resources](https://github.com/dmannion/ml-bootcamp/wiki/Dataset-Resources)
 * [AI Notes](https://github.com/dmannion/ml-bootcamp/wiki/AI-Notes)
+* [Books](https://github.com/dmannion/ml-bootcamp/wiki/Books)
 ***
 
 
