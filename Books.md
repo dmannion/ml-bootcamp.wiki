@@ -1,0 +1,1 @@
+* [A Practitioner’s Guide to Machine Learning](https://franziskahorn.de/mlbook/)
