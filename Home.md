@@ -15,7 +15,8 @@ Type of Problem
 * [Books](https://github.com/dmannion/ml-bootcamp/wiki/Books)
 ***
 
-Most common classification algorithms
+[Most common classification algorithms](https://analyticsindiamag.com/7-types-classification-algorithms/)
+
 1. Logistic Regression
 1. Naïve Bayes
 1. Stochastic Gradient Descent
