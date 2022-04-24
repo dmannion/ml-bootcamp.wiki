@@ -16,7 +16,7 @@ Type of Problem
 ***
 
 ### [Most common classification algorithms](https://analyticsindiamag.com/7-types-classification-algorithms/)
-## [Github repo](https://github.com/f2005636/Classification)
+#### [Github repo](https://github.com/f2005636/Classification)
 1. Logistic Regression
 1. Naïve Bayes
 1. Stochastic Gradient Descent
