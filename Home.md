@@ -15,6 +15,15 @@ Type of Problem
 * [Books](https://github.com/dmannion/ml-bootcamp/wiki/Books)
 ***
 
+Most common classification algorithms
+1. Logistic Regression
+1. Naïve Bayes
+1. Stochastic Gradient Descent
+1. K-Nearest Neighbours
+1. Decision Tree
+1. Random Forest
+1. Support Vector Machine
+***
 
 ![MachineLearningAlgorithms](https://user-images.githubusercontent.com/56555785/160157813-2de015e0-c71f-4a24-ba58-4d2bbba1859c.jpg)
 
