@@ -24,6 +24,7 @@ Type of Problem
 1. Decision Tree
 1. Random Forest
 1. Support Vector Machine
+![](https://analyticsindiamag.com/wp-content/uploads/2018/01/Screen-Shot-2018-01-19-at-11.01.28-AM.png)
 ***
 
 ![MachineLearningAlgorithms](https://user-images.githubusercontent.com/56555785/160157813-2de015e0-c71f-4a24-ba58-4d2bbba1859c.jpg)
