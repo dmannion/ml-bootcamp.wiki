@@ -2,7 +2,7 @@
 
 * [Pima Indians Diabetes Database](https://www.kaggle.com/datasets/uciml/pima-indians-diabetes-database) -  [Jupyter example](https://www.datacamp.com/community/tutorials/parameter-optimization-machine-learning-models)
   * [Gaussian Naive Bayes with Hyperparameter Tuning](https://www.analyticsvidhya.com/blog/2021/01/gaussian-naive-bayes-with-hyperpameter-tuning/)
-* Titanic dataset
+* [Titanic Dataset](https://www.kaggle.com/c/titanic)
   * [Parameter tuning for KNN](https://medium.com/@mohtedibf/in-depth-parameter-tuning-for-knn-4c0de485baf6)
 
 ***
