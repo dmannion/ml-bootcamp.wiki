@@ -1,6 +1,6 @@
 ### Datasets
 
-* [Pima Indians Diabetes Database](https://www.kaggle.com/datasets/uciml/pima-indians-diabetes-database)
+* [Pima Indians Diabetes Database](https://www.kaggle.com/datasets/uciml/pima-indians-diabetes-database) -  [Jupyter example](https://www.datacamp.com/community/tutorials/parameter-optimization-machine-learning-models)
 
 ***
 
