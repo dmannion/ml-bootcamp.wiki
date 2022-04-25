@@ -1,4 +1,9 @@
 ### Datasets
+
+* [Pima Indians Diabetes Database](https://www.kaggle.com/datasets/uciml/pima-indians-diabetes-database)
+
+***
+
 * [Papers with Code](https://paperswithcode.com/datasets)
 * [fast.ai research datasets collection](https://course.fast.ai/datasets)
 * [Google dataset search](https://toolbox.google.com/datasetsearch)
