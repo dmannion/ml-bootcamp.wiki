@@ -15,6 +15,8 @@ Type of Problem
 * [Books](https://github.com/dmannion/ml-bootcamp/wiki/Books)
 ***
 
+[Machine Learning tips and tricks cheatsheet](https://stanford.edu/~shervine/teaching/cs-229/cheatsheet-machine-learning-tips-and-tricks)
+
 ### [Most common classification algorithms](https://analyticsindiamag.com/7-types-classification-algorithms/)
 #### [Github repo](https://github.com/f2005636/Classification)
 1. Logistic Regression
