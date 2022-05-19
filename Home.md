@@ -22,8 +22,8 @@ Type of Problem
 1. Logistic Regression
 1. Naïve Bayes
 1. Stochastic Gradient Descent
-1. K-Nearest Neighbours   (Terraence Parr's [How to visualize decision trees](https://explained.ai/decision-tree-viz/index.html))
-1. Decision Tree
+1. K-Nearest Neighbours
+1. Decision Tree   (Terraence Parr's [How to visualize decision trees](https://explained.ai/decision-tree-viz/index.html))
 1. Random Forest
 1. Support Vector Machine
 
