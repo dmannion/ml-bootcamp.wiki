@@ -13,6 +13,11 @@ Type of Problem
 * [Dataset Resources](https://github.com/dmannion/ml-bootcamp/wiki/Dataset-Resources)
 * [AI Notes](https://github.com/dmannion/ml-bootcamp/wiki/AI-Notes)
 * [Books](https://github.com/dmannion/ml-bootcamp/wiki/Books)
+* Lex Fridman recommendations
+ * [Practical Deep Learning for Coders](https://course.fast.ai/) - [github](https://github.com/fastai/course20/tree/master/)
+ * [Welcome to Spinning Up in Deep RL!](https://spinningup.openai.com/en/latest/)
+ * [Over 200 of the Best Machine Learning, NLP, and Python Tutorials — 2018 Edition](https://medium.com/machine-learning-in-practice/over-200-of-the-best-machine-learning-nlp-and-python-tutorials-2018-edition-dd8cf53cb7dc)
+
 ***
 
 [Machine Learning tips and tricks cheatsheet](https://stanford.edu/~shervine/teaching/cs-229/cheatsheet-machine-learning-tips-and-tricks)
