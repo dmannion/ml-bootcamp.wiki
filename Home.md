@@ -2,6 +2,7 @@
 
 * [Capstone Rubric](https://github.com/dmannion/ml-bootcamp/wiki/Capstone-Project-Rubric)
 * [Capstone Project Milestones](https://github.com/dmannion/ml-bootcamp/wiki/Capstone-Project-Milestones)
+* [Generative Adversarial Networks (GAN) Based Project Ideas](https://www.projectpro.io/article/generative-adversarial-networks-gan-based-projects-to-work-on/530)
 
 
 Type of Problem
