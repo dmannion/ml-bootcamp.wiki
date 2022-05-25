@@ -13,7 +13,7 @@ Type of Problem
 ***
 * [Dataset Resources](https://github.com/dmannion/ml-bootcamp/wiki/Dataset-Resources)
 * [AI Notes](https://github.com/dmannion/ml-bootcamp/wiki/AI-Notes)
-* [Books](https://github.com/dmannion/ml-bootcamp/wiki/Books)
+* [Books & Blogs](https://github.com/dmannion/ml-bootcamp/wiki/Books)
 * Lex Fridman recommendations
   * [Practical Deep Learning for Coders](https://course.fast.ai/) - [github](https://github.com/fastai/course20/tree/master/)
   * [Welcome to Spinning Up in Deep RL!](https://spinningup.openai.com/en/latest/)
