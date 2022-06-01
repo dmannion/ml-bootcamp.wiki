@@ -1,1 +1,2 @@
 * [Terraform Provider Iterative (TPI)](https://github.com/iterative/terraform-provider-iterative)
+![](https://camo.githubusercontent.com/709c9fe92f90a0b1973e094136d216bea058f88f0d139d03cb40494f301d92c3/68747470733a2f2f7374617469632e6974657261746976652e61692f696d672f7470692f62616e6e65722e737667)
