@@ -1,3 +1,9 @@
+## Nucleic Acid Sequence Classification
+* [Analysis of DNA Sequence Classification Using CNN and Hybrid Models](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8285202/)
+* [A machine learning approach for viral genome classification (CASTOR)](https://link.springer.com/article/10.1186/s12859-017-1602-3)
+* [Demystify DNA Sequencing with Machine Learning](https://www.kaggle.com/code/nageshsingh/demystify-dna-sequencing-with-machine-learning/notebook)
+---
+
 ## Supervised Learning
 
 ### Classification
