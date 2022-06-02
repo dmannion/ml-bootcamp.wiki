@@ -1,9 +1,19 @@
 ## Nucleic Acid Sequence Classification
+* [Machine learning using intrinsic genomic signatures for rapid classification of novel pathogens: COVID-19 case study](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232391)
+* [Virus Bioinformatics](https://www.sciencedirect.com/science/article/pii/B9780128145159000345?via%3Dihub#bfur4)
 * [Analysis of DNA Sequence Classification Using CNN and Hybrid Models](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8285202/)
 * [A machine learning approach for viral genome classification (CASTOR)](https://link.springer.com/article/10.1186/s12859-017-1602-3)
 * [Bioinformatics of virus taxonomy: foundations and tools for developing sequence-based hierarchical classification](https://www.sciencedirect.com/science/article/pii/S1879625721001383)
 * [Bacteria taxonomic classification using Machine-learning models](https://www.researchgate.net/publication/348432006_Bacteria_taxonomic_classification_using_Machine_learning_models)
+
+
+## CRISPR
+* [An overview and metanalysis of machine and deep learning-based CRISPR gRNA design tools](https://pubmed.ncbi.nlm.nih.gov/31533522/)
+* [Crispr2vec: Machine Learning Model Predicts Off-Target Cuts of CRISPR systems](https://www.biorxiv.org/content/10.1101/2020.10.28.359885v2.full)
+
+### Fundamentals
 * [Demystify DNA Sequencing with Machine Learning](https://www.kaggle.com/code/nageshsingh/demystify-dna-sequencing-with-machine-learning/notebook)
+* [NIH: Artificial Intelligence, Machine Learning and Genomics](https://www.genome.gov/about-genomics/educational-resources/fact-sheets/artificial-intelligence-machine-learning-and-genomics)
 ---
 
 ## Supervised Learning
