@@ -13,4 +13,11 @@ In order to complete the configuration process, please execute the following:
 
 or manually edit the PATH variable assignments in your .bash_profile and .zshrc files.
 
-Would you like to do that automatically now? [y/N]```
+Would you like to do that automatically now? [y/N]
+y
+OK, done.
+
+To activate EDirect for this terminal session, please execute the following:
+
+export PATH=${PATH}:${HOME}/edirect
+```
