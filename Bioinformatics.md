@@ -1,3 +1,3 @@
 # Tools
 * **NCBI**
-  * [Entrez Direct](https://www.ncbi.nlm.nih.gov/books/NBK179288/)
+  * [Entrez Direct](https://github.com/dmannion/ml-bootcamp/wiki/Entrez-Direct)
