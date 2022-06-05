@@ -10,6 +10,7 @@
 ## CRISPR
 * [An overview and metanalysis of machine and deep learning-based CRISPR gRNA design tools](https://pubmed.ncbi.nlm.nih.gov/31533522/)
 * [Crispr2vec: Machine Learning Model Predicts Off-Target Cuts of CRISPR systems](https://www.biorxiv.org/content/10.1101/2020.10.28.359885v2.full)
+* [Designing sensitive viral diagnostics with machine learning](https://www.nature.com/articles/s41587-022-01213-5)
 
 ### Fundamentals
 * [Demystify DNA Sequencing with Machine Learning](https://www.kaggle.com/code/nageshsingh/demystify-dna-sequencing-with-machine-learning/notebook)
