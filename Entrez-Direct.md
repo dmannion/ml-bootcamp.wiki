@@ -21,3 +21,8 @@ To activate EDirect for this terminal session, please execute the following:
 
 export PATH=${PATH}:${HOME}/edirect
 ```
+
+Examples:
+```
+ % ~/edirect/esearch -db sra -query SRR10971381 | ~/edirect/efetch -format fasta
+```
