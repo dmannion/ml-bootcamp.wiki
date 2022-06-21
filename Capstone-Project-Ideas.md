@@ -15,6 +15,7 @@
 ### Fundamentals
 * [Demystify DNA Sequencing with Machine Learning](https://www.kaggle.com/code/nageshsingh/demystify-dna-sequencing-with-machine-learning/notebook)
 * [NIH: Artificial Intelligence, Machine Learning and Genomics](https://www.genome.gov/about-genomics/educational-resources/fact-sheets/artificial-intelligence-machine-learning-and-genomics)
+* [DNA-classifier](https://github.com/Chaitanyakaul97/DNA-classifier/blob/master/DNA%20classifier%20using%20NLP.ipynb)
 
 ## Capstone
 * [Analysis of DNA Sequence Classification Using CNN and Hybrid Models](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8285202/)
