@@ -4,7 +4,6 @@
 * [A machine learning approach for viral genome classification (CASTOR)](https://link.springer.com/article/10.1186/s12859-017-1602-3)
 * [Bioinformatics of virus taxonomy: foundations and tools for developing sequence-based hierarchical classification](https://www.sciencedirect.com/science/article/pii/S1879625721001383)
 * [Bacteria taxonomic classification using Machine-learning models](https://www.researchgate.net/publication/348432006_Bacteria_taxonomic_classification_using_Machine_learning_models)
-* [The Unreasonable Effectiveness of Recurrent Neural Networks](http://karpathy.github.io/2015/05/21/rnn-effectiveness/)
 
 
 ## CRISPR
@@ -18,6 +17,7 @@
 * [NIH: Artificial Intelligence, Machine Learning and Genomics](https://www.genome.gov/about-genomics/educational-resources/fact-sheets/artificial-intelligence-machine-learning-and-genomics)
 * [DNA-classifier](https://github.com/Chaitanyakaul97/DNA-classifier/blob/master/DNA%20classifier%20using%20NLP.ipynb)
 * [NLP using CNN](https://www.kaggle.com/code/rohitag13/bidirectional-gru-cnn/notebook)
+* [The Unreasonable Effectiveness of Recurrent Neural Networks](http://karpathy.github.io/2015/05/21/rnn-effectiveness/)
 
 ## Capstone
 * [Analysis of DNA Sequence Classification Using CNN and Hybrid Models](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8285202/)
