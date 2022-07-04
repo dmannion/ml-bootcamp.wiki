@@ -19,7 +19,7 @@
 * [NLP using CNN](https://www.kaggle.com/code/rohitag13/bidirectional-gru-cnn/notebook)
 * [The Unreasonable Effectiveness of Recurrent Neural Networks](http://karpathy.github.io/2015/05/21/rnn-effectiveness/)
 * DNA Classifiers
-** * [DNA-classifier](https://github.com/Chaitanyakaul97/DNA-classifier/blob/master/DNA%20classifier%20using%20NLP.ipynb)
+** [DNA-classifier](https://github.com/Chaitanyakaul97/DNA-classifier/blob/master/DNA%20classifier%20using%20NLP.ipynb)
 
 
 ## Capstone
