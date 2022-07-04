@@ -12,7 +12,7 @@
 * [Designing sensitive viral diagnostics with machine learning](https://www.nature.com/articles/s41587-022-01213-5)
 
 
-### Fundamentals
+## Fundamentals
 * [Reading and writing FASTA files](https://colab.research.google.com/github/zaneveld/full_spectrum_bioinformatics/blob/master/content/06_biological_sequences/reading_and_writing_fasta_files.ipynb#scrollTo=apEQtx1ysTTs)
 * [Demystify DNA Sequencing with Machine Learning](https://www.kaggle.com/code/nageshsingh/demystify-dna-sequencing-with-machine-learning/notebook)
 * [NIH: Artificial Intelligence, Machine Learning and Genomics](https://www.genome.gov/about-genomics/educational-resources/fact-sheets/artificial-intelligence-machine-learning-and-genomics)
