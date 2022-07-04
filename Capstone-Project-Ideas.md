@@ -29,7 +29,7 @@
 )
 
 ---
-### Process
+## Process
 * [Bayesian optimization for automated hyperparameter tuning](https://towardsdatascience.com/automated-machine-learning-hyperparameter-tuning-in-python-dfda59b72f8a)
 
 ---
