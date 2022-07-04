@@ -12,7 +12,12 @@
 * [Designing sensitive viral diagnostics with machine learning](https://www.nature.com/articles/s41587-022-01213-5)
 
 
-## Fundamentals
+## Capstone
+* [Analysis of DNA Sequence Classification Using CNN and Hybrid Models](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8285202/)
+* [Taxonomic classification of metagenomic sequences from Relative Abundance Index profiles using deep learning](https://www.sciencedirect.com/science/article/pii/S1746809421001361?casa_token=kohhbI2OKN8AAAAA:AhNN57YTGk7D0Ye6M47DY7INEU8TsQ_Lhvdgv1KPLsCRqSmmmzVQUao9PbWV47isagxWA0GlVTQ)
+)
+
+### Fundamentals
 * [Reading and writing FASTA files](https://colab.research.google.com/github/zaneveld/full_spectrum_bioinformatics/blob/master/content/06_biological_sequences/reading_and_writing_fasta_files.ipynb#scrollTo=apEQtx1ysTTs)
 * [Demystify DNA Sequencing with Machine Learning](https://www.kaggle.com/code/nageshsingh/demystify-dna-sequencing-with-machine-learning/notebook)
 * [NIH: Artificial Intelligence, Machine Learning and Genomics](https://www.genome.gov/about-genomics/educational-resources/fact-sheets/artificial-intelligence-machine-learning-and-genomics)
@@ -23,10 +28,7 @@
   * [LSTM for binary DNA sequence classification](https://github.com/philippmuench/dna_lstm)
 
 
-## Capstone
-* [Analysis of DNA Sequence Classification Using CNN and Hybrid Models](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8285202/)
-* [Taxonomic classification of metagenomic sequences from Relative Abundance Index profiles using deep learning](https://www.sciencedirect.com/science/article/pii/S1746809421001361?casa_token=kohhbI2OKN8AAAAA:AhNN57YTGk7D0Ye6M47DY7INEU8TsQ_Lhvdgv1KPLsCRqSmmmzVQUao9PbWV47isagxWA0GlVTQ)
-)
+
 
 ---
 ## Process
