@@ -18,6 +18,7 @@
 )
 
 ### Fundamentals
+* [play with the COVID2–19 DNA sequence data](https://github.com/nageshsinghc4/COVID-19-coronavirus)
 * [Deep Learning for Genomics: A Concise Overview](https://github.com/vyvy3n/DLforGenomics)
 * [Reading and writing FASTA files](https://colab.research.google.com/github/zaneveld/full_spectrum_bioinformatics/blob/master/content/06_biological_sequences/reading_and_writing_fasta_files.ipynb#scrollTo=apEQtx1ysTTs)
 * [Demystify DNA Sequencing with Machine Learning](https://www.kaggle.com/code/nageshsingh/demystify-dna-sequencing-with-machine-learning/notebook)
