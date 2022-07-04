@@ -20,6 +20,7 @@
 * [The Unreasonable Effectiveness of Recurrent Neural Networks](http://karpathy.github.io/2015/05/21/rnn-effectiveness/)
 * DNA Classifiers
   * [DNA-classifier](https://github.com/Chaitanyakaul97/DNA-classifier/blob/master/DNA%20classifier%20using%20NLP.ipynb) :arrow_down:
+  * [LSTM for binary DNA sequence classification](https://github.com/philippmuench/dna_lstm)
 
 
 ## Capstone
