@@ -13,6 +13,7 @@
 
 
 ## Capstone
+* [DNA Sequences Classification with Deep Learning:A Survey (pdf)](https://github.com/dmannion/ml-bootcamp/blob/main/DNA_Sequences_Classification_with_Deep_L.pdf)
 * [Analysis of DNA Sequence Classification Using CNN and Hybrid Models](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8285202/)
 * [Taxonomic classification of metagenomic sequences from Relative Abundance Index profiles using deep learning](https://www.sciencedirect.com/science/article/pii/S1746809421001361?casa_token=kohhbI2OKN8AAAAA:AhNN57YTGk7D0Ye6M47DY7INEU8TsQ_Lhvdgv1KPLsCRqSmmmzVQUao9PbWV47isagxWA0GlVTQ)
 )
