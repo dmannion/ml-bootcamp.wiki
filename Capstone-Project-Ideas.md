@@ -27,8 +27,10 @@
 * [The Unreasonable Effectiveness of Recurrent Neural Networks](http://karpathy.github.io/2015/05/21/rnn-effectiveness/)
 * DNA Classifiers
   * LSTM-RNN
+    * [Applying Long Short-Term Memory Networks (LSTM) for DNA Sequence Classification](https://medium.com/mlearning-ai/apply-machine-learning-algorithms-for-genomics-data-classification-132972933723#7c36)
     * [DNA-classifier](https://github.com/Chaitanyakaul97/DNA-classifier/blob/master/DNA%20classifier%20using%20NLP.ipynb) :arrow_down:
   * Other algorithms
+    * [Apply Machine Learning Algorithms for Genomics Data Classification](https://medium.com/mlearning-ai/apply-machine-learning-algorithms-for-genomics-data-classification-132972933723)
     * [Classification of DNA Using Supervised Machine Learning Techniques](https://github.com/balshersingh10/DNA-Classification-The-Dataset)
 
 
