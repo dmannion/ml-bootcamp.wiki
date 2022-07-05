@@ -16,6 +16,8 @@
 * [Analysis of DNA Sequence Classification Using CNN and Hybrid Models](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8285202/)
 * [Taxonomic classification of metagenomic sequences from Relative Abundance Index profiles using deep learning](https://www.sciencedirect.com/science/article/pii/S1746809421001361?casa_token=kohhbI2OKN8AAAAA:AhNN57YTGk7D0Ye6M47DY7INEU8TsQ_Lhvdgv1KPLsCRqSmmmzVQUao9PbWV47isagxWA0GlVTQ)
 )
+* [A Recurrent Neural Network approach for whole genome bacteria identification](https://www.tandfonline.com/doi/full/10.1080/08839514.2021.1922842)
+  * [Bacteria identification using whole genome sequences](https://github.com/lelugom/wgs_classifier)
 
 ### Fundamentals
 * [play with the COVID2–19 DNA sequence data](https://github.com/nageshsinghc4/COVID-19-coronavirus)
