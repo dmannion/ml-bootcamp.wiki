@@ -26,7 +26,7 @@
 * [Virus Bioinformatics](https://www.sciencedirect.com/science/article/pii/B9780128145159000345?via%3Dihub#bfur4)
 * [A machine learning approach for viral genome classification (CASTOR)](https://link.springer.com/article/10.1186/s12859-017-1602-3)
 * [Bioinformatics of virus taxonomy: foundations and tools for developing sequence-based hierarchical classification](https://www.sciencedirect.com/science/article/pii/S1879625721001383)
-* [Bacteria taxonomic classification using Machine-learning models](https://www.researchgate.net/publication/348432006_Bacteria_taxonomic_classification_using_Machine_learning_models)
+* [Bacteria taxonomic classification using Machine-learning models](https://github.com/dmannion/ml-bootcamp/blob/main/docs/Bacteria-taxonomic-classification-using-Machinelearning-models.pdf)
 
 
 ## CRISPR
