@@ -16,6 +16,9 @@
   * [Orthopoxvirus (including Monkeypox virus)](https://www.ncbi.nlm.nih.gov/data-hub/taxonomy/10242/)
 * [Taxonomy Browser (Taxonomy ID: 2697049): Severe acute respiratory syndrome coronavirus 2](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=2697049&lvl=3&lin=f&keep=1&srchmode=1&unlock)
 ---
+* [DNA classifier using Natural Language Processing. Used K-mer method to convert sequence strings into fixed size words](https://github.com/Chaitanyakaul97/DNA-classifier)
+* [Bacteria identification using whole genome sequences](https://github.com/lelugom/wgs_classifier)
+---
 * [Machine learning using intrinsic genomic signatures for rapid classification of novel pathogens: COVID-19 case study](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232391)
 * [Virus Bioinformatics](https://www.sciencedirect.com/science/article/pii/B9780128145159000345?via%3Dihub#bfur4)
 * [A machine learning approach for viral genome classification (CASTOR)](https://link.springer.com/article/10.1186/s12859-017-1602-3)
