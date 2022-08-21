@@ -14,6 +14,7 @@
 * [ncbi-datasets-pylib: lets you easily gather data from across NCBI databases](https://pypi.org/project/ncbi-datasets-pylib/)
 * [Monkeypox virus: Complete genome from the current outbreak now available in GenBank](https://ncbiinsights.ncbi.nlm.nih.gov/2022/05/26/monkeypox-virus-genome/)
   * [Orthopoxvirus (including Monkeypox virus)](https://www.ncbi.nlm.nih.gov/data-hub/taxonomy/10242/)
+* [Taxonomy Browser (Taxonomy ID: 2697049): Severe acute respiratory syndrome coronavirus 2](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=2697049&lvl=3&lin=f&keep=1&srchmode=1&unlock)
 ---
 * [Machine learning using intrinsic genomic signatures for rapid classification of novel pathogens: COVID-19 case study](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232391)
 * [Virus Bioinformatics](https://www.sciencedirect.com/science/article/pii/B9780128145159000345?via%3Dihub#bfur4)
