@@ -4,6 +4,7 @@
 * [LSTM to Detect Neanderthal DNA](https://towardsdatascience.com/lstm-to-detect-neanderthal-dna-843df7e85743)
 * [Deep Learning for Neanderthal Introgression](https://github.com/NikolayOskolkov/LSTMNeanderthalDNA/blob/master/NeanderthalIntrogression.ipynb)
 * [Detecting Neanderthal Introgression with Deep Learning](https://github.com/NikolayOskolkov/DeepLearningNeanderthalIntrogression/blob/master/DeepLearningNeanderthalIntrogression.ipynb)
+* [Analysis code accompanying the manuscript "Impacts of Neandertal-introgressed sequences on the landscape of human gene expression"](https://github.com/rmccoy7541/neanderthal_ase)
 ---
 * [Machine learning using intrinsic genomic signatures for rapid classification of novel pathogens: COVID-19 case study](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232391)
 * [Virus Bioinformatics](https://www.sciencedirect.com/science/article/pii/B9780128145159000345?via%3Dihub#bfur4)
