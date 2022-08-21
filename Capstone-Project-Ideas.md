@@ -14,6 +14,7 @@
 * [NCBI Taxonomy Browser - Viruses](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Undef&id=10239&lvl=3&keep=1&srchmode=1&unlock)
 * [Install and use the NCBI Datasets command line tools](https://www.ncbi.nlm.nih.gov/datasets/docs/v1/download-and-install/)
 * [ncbi-datasets-pylib: lets you easily gather data from across NCBI databases](https://pypi.org/project/ncbi-datasets-pylib/)
+  * [Example Jupyter Notebooks to demo the use of ncbi-datasets python library](https://github.com/ncbi/datasets/tree/master/examples/jupyter)
 * [Monkeypox virus: Complete genome from the current outbreak now available in GenBank](https://ncbiinsights.ncbi.nlm.nih.gov/2022/05/26/monkeypox-virus-genome/)
   * [Orthopoxvirus (including Monkeypox virus)](https://www.ncbi.nlm.nih.gov/data-hub/taxonomy/10242/)
 * [Taxonomy Browser (Taxonomy ID: 2697049): Severe acute respiratory syndrome coronavirus 2](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=2697049&lvl=3&lin=f&keep=1&srchmode=1&unlock)
