@@ -3,7 +3,7 @@
 * [Deep Learning on Neanderthal Genes](https://towardsdatascience.com/deep-learning-on-neanderthal-genes-ad1478cf37e7)
 * [LSTM to Detect Neanderthal DNA](https://towardsdatascience.com/lstm-to-detect-neanderthal-dna-843df7e85743)
 * [Deep Learning for Neanderthal Introgression](https://github.com/NikolayOskolkov/DeepLearningNeanderthalIntrogression/blob/master/NeanderthalIntrogression.ipynb)
-*  [notebook](https://github.com/NikolayOskolkov/LSTMNeanderthalDNA/blob/master/NeanderthalIntrogression.ipynb)
+*   [notebook](https://github.com/NikolayOskolkov/LSTMNeanderthalDNA/blob/master/NeanderthalIntrogression.ipynb)
 * [Detecting Neanderthal Introgression with Deep Learning](https://github.com/NikolayOskolkov/DeepLearningNeanderthalIntrogression/blob/master/DeepLearningNeanderthalIntrogression.ipynb)
 * [Analysis code accompanying the manuscript "Impacts of Neandertal-introgressed sequences on the landscape of human gene expression"](https://github.com/rmccoy7541/neanderthal_ase)
 ---
