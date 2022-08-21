@@ -20,7 +20,7 @@
 ---
 * [DNA classifier using Natural Language Processing. Used K-mer method to convert sequence strings into fixed size words](https://github.com/Chaitanyakaul97/DNA-classifier)
 * [Bacteria identification using whole genome sequences](https://github.com/lelugom/wgs_classifier)
-
+* [Bacteria taxonomic classification using Machinelearning models](https://github.com/dmannion/ml-bootcamp/blob/main/docs/Bacteria-taxonomic-classification-using-Machinelearning-models.pdf)
 ---
 * [Machine learning using intrinsic genomic signatures for rapid classification of novel pathogens: COVID-19 case study](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232391)
 * [Virus Bioinformatics](https://www.sciencedirect.com/science/article/pii/B9780128145159000345?via%3Dihub#bfur4)
