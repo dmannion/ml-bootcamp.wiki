@@ -1,4 +1,5 @@
 ## Nucleic Acid Sequence Classification
+* [Deep Learning on Neanderthal Genes](https://towardsdatascience.com/deep-learning-on-neanderthal-genes-ad1478cf37e7)
 * [LSTM to Detect Neanderthal DNA](https://towardsdatascience.com/lstm-to-detect-neanderthal-dna-843df7e85743)
 * [Deep Learning for Neanderthal Introgression](https://github.com/NikolayOskolkov/LSTMNeanderthalDNA/blob/master/NeanderthalIntrogression.ipynb)
 * [Machine learning using intrinsic genomic signatures for rapid classification of novel pathogens: COVID-19 case study](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232391)
