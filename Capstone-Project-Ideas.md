@@ -18,6 +18,7 @@
   * [Orthopoxvirus (including Monkeypox virus)](https://www.ncbi.nlm.nih.gov/data-hub/taxonomy/10242/)
 * [Taxonomy Browser (Taxonomy ID: 2697049): Severe acute respiratory syndrome coronavirus 2](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=2697049&lvl=3&lin=f&keep=1&srchmode=1&unlock)
 ---
+* [A deep bidirectional recurrent neural network for identification of SARS-CoV-2 from viral genome sequences](https://www.aimspress.com/article/doi/10.3934/mbe.2021440?viewType=HTML)
 * [DNA classifier using Natural Language Processing. Used K-mer method to convert sequence strings into fixed size words](https://github.com/Chaitanyakaul97/DNA-classifier)
 * [Bacteria identification using whole genome sequences](https://github.com/lelugom/wgs_classifier)
 * [Bacteria taxonomic classification using Machine-learning models](https://github.com/dmannion/ml-bootcamp/blob/main/docs/Bacteria-taxonomic-classification-using-Machinelearning-models.pdf)
