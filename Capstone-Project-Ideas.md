@@ -12,6 +12,7 @@
 * [NCBI Taxonomy Browser - Viruses](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Undef&id=10239&lvl=3&keep=1&srchmode=1&unlock)
 * [Install and use the NCBI Datasets command line tools](https://www.ncbi.nlm.nih.gov/datasets/docs/v1/download-and-install/)
 * [ncbi-datasets-pylib: lets you easily gather data from across NCBI databases](https://pypi.org/project/ncbi-datasets-pylib/)
+* [Monkeypox virus: Complete genome from the current outbreak now available in GenBank](https://ncbiinsights.ncbi.nlm.nih.gov/2022/05/26/monkeypox-virus-genome/)
 ---
 * [Machine learning using intrinsic genomic signatures for rapid classification of novel pathogens: COVID-19 case study](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232391)
 * [Virus Bioinformatics](https://www.sciencedirect.com/science/article/pii/B9780128145159000345?via%3Dihub#bfur4)
