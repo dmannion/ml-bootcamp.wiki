@@ -27,13 +27,14 @@
 * [A machine learning approach for viral genome classification (CASTOR)](https://link.springer.com/article/10.1186/s12859-017-1602-3)
 * [Bioinformatics of virus taxonomy: foundations and tools for developing sequence-based hierarchical classification](https://www.sciencedirect.com/science/article/pii/S1879625721001383)
 * [Bacteria taxonomic classification using Machine-learning models](https://www.researchgate.net/publication/348432006_Bacteria_taxonomic_classification_using_Machine_learning_models)
-
+* [Coronavirus COVID-19 Genome Analysis using Biopython](https://www.kdnuggets.com/2020/04/coronavirus-covid-19-genome-analysis-biopython.html)
+* [DNA Sequences Classification with Deep Learning: A Survey](https://www.academia.edu/70016095/DNA_Sequences_Classification_with_Deep_Learning_A_Survey)
 
 ## CRISPR
 * [An overview and metanalysis of machine and deep learning-based CRISPR gRNA design tools](https://pubmed.ncbi.nlm.nih.gov/31533522/)
 * [Crispr2vec: Machine Learning Model Predicts Off-Target Cuts of CRISPR systems](https://www.biorxiv.org/content/10.1101/2020.10.28.359885v2.full)
 * [Designing sensitive viral diagnostics with machine learning](https://www.nature.com/articles/s41587-022-01213-5)
-
+* [A Combination of Convolutional andRecurrent Deep Neural Networks for NucleosomePositioning Identification](https://github.com/DeepLearningForSequence/CORENup-A-Combination-of-Convolutional-and-Recurrent-Deep-Neural-Networks-for-NucleosomePositioning)
 
 ## Capstone
 * [DNA Sequences Classification with Deep Learning:A Survey (pdf)](https://github.com/dmannion/ml-bootcamp/blob/main/DNA_Sequences_Classification_with_Deep_L.pdf)
