@@ -1,3 +1,5 @@
+* [ai-dave/ml-gene](https://github.com/ai-dave/ml-gene)
+---
 ## Nucleic Acid Sequence Classification
 * [Impacts of Neanderthal-Introgressed Sequences on the Landscape of Human Gene Expression](https://www.cell.com/cell/fulltext/S0092-8674(17)30128-9?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0092867417301289%3Fshowall%3Dtrue)
 * [Deep Learning on Neanderthal Genes](https://towardsdatascience.com/deep-learning-on-neanderthal-genes-ad1478cf37e7)
@@ -18,6 +20,7 @@
 ---
 * [DNA classifier using Natural Language Processing. Used K-mer method to convert sequence strings into fixed size words](https://github.com/Chaitanyakaul97/DNA-classifier)
 * [Bacteria identification using whole genome sequences](https://github.com/lelugom/wgs_classifier)
+
 ---
 * [Machine learning using intrinsic genomic signatures for rapid classification of novel pathogens: COVID-19 case study](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232391)
 * [Virus Bioinformatics](https://www.sciencedirect.com/science/article/pii/B9780128145159000345?via%3Dihub#bfur4)
