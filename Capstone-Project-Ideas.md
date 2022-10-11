@@ -1,5 +1,7 @@
 * [ai-dave/ml-gene](https://github.com/ai-dave/ml-gene)
 ---
+## Mutation classification/identification
+* [Machine Learning for Biology: How Will COVID-19 Mutate Next?](https://towardsdatascience.com/machine-learning-for-biology-how-will-covid-19-mutate-next-4df93cfaf544)
 ## Nucleic Acid Sequence Classification
 * [Impacts of Neanderthal-Introgressed Sequences on the Landscape of Human Gene Expression](https://www.cell.com/cell/fulltext/S0092-8674(17)30128-9?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0092867417301289%3Fshowall%3Dtrue)
 * [Deep Learning on Neanderthal Genes](https://towardsdatascience.com/deep-learning-on-neanderthal-genes-ad1478cf37e7)
