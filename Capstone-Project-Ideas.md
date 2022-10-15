@@ -1,5 +1,6 @@
 * [ai-dave/ml-gene](https://github.com/ai-dave/ml-gene)
 ---
+* [How to process bio-sequences for use in Data Science](https://towardsdatascience.com/how-to-process-bio-sequences-for-use-in-data-science-7740c199c412)
 ## Mutation classification/identification
 * [Machine Learning for Biology: How Will COVID-19 Mutate Next?](https://towardsdatascience.com/machine-learning-for-biology-how-will-covid-19-mutate-next-4df93cfaf544)
 ## Nucleic Acid Sequence Classification
